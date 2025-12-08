@@ -31,7 +31,7 @@ export default function Appoinment() {
       .then(
         () => {
           console.log('SUCCESS!');
-          alert('Thanks for Booking Appointment');
+          alert('Thank you for your email. We will get back to you shortly.');
           setData({
             name: '',
             number: '',
